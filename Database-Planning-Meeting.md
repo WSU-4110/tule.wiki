@@ -1,0 +1,1 @@
+Team collectively went through all UI components and identified necessary data fields in the database.
