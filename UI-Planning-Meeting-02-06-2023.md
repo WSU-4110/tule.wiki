@@ -1,0 +1,1 @@
+We spent a couple of hours finalizing the UI layout with regards to necessary fields
