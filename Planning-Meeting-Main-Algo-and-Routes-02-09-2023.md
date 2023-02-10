@@ -1,0 +1,1 @@
+Oskar, Will, and Omar worked on main schedule creation algorithm. Maaz and Bryan worked on some of the routes. Algo seems complete. Routes are not.
