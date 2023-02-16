@@ -1,0 +1,2 @@
+- UI setup updates
+- UML Diagram assignment brainstorm
