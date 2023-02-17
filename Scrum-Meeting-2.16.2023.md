@@ -1,0 +1,2 @@
+- Finished use case diagram 
+- Demo 1 deliverables planning
