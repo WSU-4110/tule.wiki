@@ -12,7 +12,7 @@
     ![sample terminal view]()
 
 3. Run this command in your terminal \
-    `git clone `
+    `git clone https://github.com/WSU-4110/tule.git`
 
 ## Link to remote branch
 Branch names : yourInitials-some-meaningful-name. e.g. ioa-about-us-pages
@@ -36,7 +36,7 @@ Branch names : yourInitials-some-meaningful-name. e.g. ioa-about-us-pages
     >`branch-name 0ad4ead some commit message`
 
 ## Add New code/files/folders
-**Make sure to add all your new content in the NCAWesite theme folder.**
+**Make sure to add all your new content in the tule.**
 
 ## Add(Push) Code to Remote Branch
 Make sure you to test your new/modified code before pushing.
@@ -62,7 +62,7 @@ Staged file will appear in <font style="color:green">green</font>.
     Sample success message:
         ![sample push success message](/images/success-push.png)
 
-        Click/Follow the link remote:   * to make a Pull Request.
+        Click/Follow the link remote:   https://github.com/WSU-4110/tule.git * to make a Pull Request.
         
 ## Making a Pull Request
 1. Leave a comment on what is in the new code
