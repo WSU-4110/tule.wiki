@@ -6,12 +6,8 @@
 - Git (installed on your computer)
 
 ## Clone Remote Repository
-1. Create a theme folder in your WP themes folder, title it **NCAWebsite** (if you have don't use to WP, still create the folder somewhere)
-2. Open a terminal in VS Code at the folder location. Click *Ctrl +`* to open a the terminal window\
-    It will appear like so:\
-    ![sample terminal view]()
 
-3. Run this command in your terminal \
+1. Run this command in your terminal \
     `git clone https://github.com/WSU-4110/tule.git`
 
 ## Link to remote branch
