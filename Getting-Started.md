@@ -9,10 +9,10 @@
 1. Create a theme folder in your WP themes folder, title it **NCAWebsite** (if you have don't use to WP, still create the folder somewhere)
 2. Open a terminal in VS Code at the folder location. Click *Ctrl +`* to open a the terminal window\
     It will appear like so:\
-    ![sample terminal view](https://github.com/Israeladebisi/NCAWebsite/wikiHow/commands%20to%20remember.md)
+    ![sample terminal view]()
 
 3. Run this command in your terminal \
-    `git clone https://github.com/Israeladebisi/NCAWebsite.git`
+    `git clone `
 
 ## Link to remote branch
 Branch names : yourInitials-some-meaningful-name. e.g. ioa-about-us-pages
@@ -62,7 +62,7 @@ Staged file will appear in <font style="color:green">green</font>.
     Sample success message:
         ![sample push success message](/images/success-push.png)
 
-        Click/Follow the link remote:  https://github.com/Israeladebisi/NCAWebsite/pull/new/branch-name * to make a Pull Request.
+        Click/Follow the link remote:   * to make a Pull Request.
         
 ## Making a Pull Request
 1. Leave a comment on what is in the new code
