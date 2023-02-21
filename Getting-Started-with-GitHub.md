@@ -66,3 +66,8 @@ Staged file will appear in <font style="color:green">green</font>.
 3. Click Create Request button.
 ![create PR](/images/create-pr.png)
     Your job is done. Cue happy dance!
+
+
+## Getting Most Recent Version
+Run `git pull` 
+     This might cause an error if the upstream is not set properly. If it errors, run `git push origin HEAD` or `git push` as suggested in the terminal.
