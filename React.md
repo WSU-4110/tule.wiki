@@ -5,4 +5,4 @@
 - [Intro to React Tutorial(tic-tac-toe)](https://reactjs.org/tutorial/tutorial.html)
 - [javascript fetch tutorial](https://upmostly.com/tutorials/how-to-post-requests-react)
 -[React Youtube Tutorial](https://www.youtube.com/watch?v=Dorf8i6lCuk)
--[React POST request example}(https://reqbin.com/code/javascript/wzp2hxwh/javascript-post-request-example)
+-[React POST request example](https://reqbin.com/code/javascript/wzp2hxwh/javascript-post-request-example)
