@@ -6,3 +6,5 @@
 - [javascript fetch tutorial](https://upmostly.com/tutorials/how-to-post-requests-react)
 - [React Youtube Tutorial](https://www.youtube.com/watch?v=Dorf8i6lCuk)
 - [React POST request example](https://reqbin.com/code/javascript/wzp2hxwh/javascript-post-request-example)
+- [Adding Bootstrap to React](https://blog.logrocket.com/using-bootstrap-with-react-tutorial-with-examples/#add-bootstrap-react-using-bootstrap-cdn)
+- [Bootstrap Documentation](https://getbootstrap.com/docs/4.0/components/navs/#horizontal-alignment)
