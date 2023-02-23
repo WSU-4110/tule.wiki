@@ -1,8 +1,8 @@
 Notes:
 Maaz:
-Done: Worked on getAllTasks route with Bryan, finished getAllTasksRoute, DeleteTask route may not be right.
-Going to do: More routes.
-Obstacles: Learning process.
+Done: Worked on getAllTasks route with Bryan, finished getAllTasksRoute, DeleteTask route may not be right. \n
+Going to do: More routes. \n
+Obstacles: Learning process.\n
 
 Bryan:
 Done: Assignment finished, and assisted Maaz
