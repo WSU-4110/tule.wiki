@@ -1,5 +1,9 @@
 # Sprint Review
 ## Completed
-We created a splash page, a login page, and account create page. We also finished the LoginVerify and AccountCreate routes.
+- created splash page 
+- created login page
+- created account create page 
+- finished LoginVerify route 
+- finished AccountCreate route
 ## Backlog
-Linking the front end to back with fetch requests
+- Linking the front end to back with fetch requests
