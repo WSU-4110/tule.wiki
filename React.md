@@ -8,3 +8,4 @@
 - [React POST request example](https://reqbin.com/code/javascript/wzp2hxwh/javascript-post-request-example)
 - [Adding Bootstrap to React](https://blog.logrocket.com/using-bootstrap-with-react-tutorial-with-examples/#add-bootstrap-react-using-bootstrap-cdn)
 - [Bootstrap Documentation](https://getbootstrap.com/docs/4.0/components/navs/#horizontal-alignment)
+- [React Bootstrap Documentation](https://react-bootstrap.netlify.app/components/buttons/)
