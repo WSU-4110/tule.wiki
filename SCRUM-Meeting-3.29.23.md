@@ -5,6 +5,7 @@
 
 ## What are you planning of getting done?
 - Making schedule page
+- Edit Schedule Page
 
 ## What are you obstacles?
 - None
@@ -42,6 +43,7 @@
 ## What are you planning of getting done?
 - Task list page route
 - Algorithm completion 
+- Progress tracking feature
 
 ## What are you obstacles?
 - None
