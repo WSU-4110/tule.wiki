@@ -15,6 +15,6 @@
 - To Do: Continue work on schedule page, schedule editing pages
 - Obstacles: unclear requirements for schedule page. 
 ### Will:
-- Done: Not Present
-- To Do: 
-- Obstacles: 
+- Done: Assisting in task fetch request completion
+- To Do: Display task info from the backend
+- Obstacles: none
