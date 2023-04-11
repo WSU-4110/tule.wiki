@@ -8,7 +8,7 @@
 - Obstacles: 
 ### Omar:
 - Done: Haven't done anything
-- To Do: Most of the issues are done
+- To Do: add location to edit task and add task modals. add the data to the fetch request as well.
 - Obstacles: doesn't know what to do
 ### Oskar:
 - Done: Unit testing, combined schedule and active hours modal
