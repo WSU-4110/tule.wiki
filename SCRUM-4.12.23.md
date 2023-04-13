@@ -28,7 +28,7 @@
 - Add location to modals
 
 ## Any obstacle?
-- pc issues, had to reinstall Windows
+- pc issues, had to clean install Windows
 
 # William:
 ## What have you done?
