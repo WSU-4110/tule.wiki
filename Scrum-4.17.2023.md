@@ -1,24 +1,24 @@
 # Maaz:
-- Done:
-- To-do:
-- Obstacles:
+- Done: finished finish-task early route, syntax using
+- To-do: styling
+- Obstacles: implementing user task archive
 
 # Bryan:
-- Done:
-- To-do:
-- Obstacles:
+- Done: Half way through algorithm
+- To-do: Finish algorithm
+- Obstacles: Schedule generation
 
 # Oskar:
-- Done:
-- To-do:
-- Obstacles:
+- Done: Schedule object creating, algorithm w/ Bryan, schedule component
+- To-do: finish and touches
+- Obstacles: none
 
 # Omar:
-- Done:
-- To-do:
-- Obstacles:
+- Done: added location field to add and edit task modal, fixed edit task modal
+- To-do: finish edit task modal
+- Obstacles: none
 
 # William:
-- Done:
-- To-do:
-- Obstacles:
+- Done: styling for task list
+- To-do: login encryption, progress tracking
+- Obstacles: none
