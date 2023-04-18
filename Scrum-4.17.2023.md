@@ -3,22 +3,22 @@
 - To-do:
 - Obstacles:
 
-#Bryan:
+# Bryan:
 - Done:
 - To-do:
 - Obstacles:
 
-#Oskar:
+# Oskar:
 - Done:
 - To-do:
 - Obstacles:
 
-#Omar:
+# Omar:
 - Done:
 - To-do:
 - Obstacles:
 
-#William:
+# William:
 - Done:
 - To-do:
 - Obstacles:
