@@ -3,3 +3,11 @@
 - Schedule page completion
 - Schedule Editing pages
 - Progress Tracker on task list page
+
+# Sprint 3 Goals Accomplished:
+- Task list page linking
+- Schedule page completion
+- Schedule Editing pages
+    - Not fully functional:
+        - Couldn't save edited data to backend
+- Progress Tracker on task list page
